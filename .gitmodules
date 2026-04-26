@@ -1,0 +1,18 @@
+[submodule "modules/utils"]
+	path = modules/utils
+	url = https://github.com/filleto/utils.git
+[submodule "modules/cli"]
+	path = modules/cli
+	url = https://github.com/filleto/cli.git
+[submodule "modules/config"]
+	path = modules/config
+	url = https://github.com/filleto/config.git
+[submodule "modules/cache"]
+	path = modules/cache
+	url = https://github.com/filleto/cache.git
+[submodule "modules/runtime"]
+	path = modules/runtime
+	url = https://github.com/filleto/runtime.git
+[submodule "modules/core"]
+	path = modules/core
+	url = https://github.com/filleto/core.git
